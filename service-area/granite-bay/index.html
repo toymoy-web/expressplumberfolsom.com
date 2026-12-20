@@ -16,12 +16,22 @@
 <link href="/assets/img/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png"/>
 <link href="/assets/img/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
 <link href="/favicon.ico" rel="icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link as="image" fetchpriority="high" href="/assets/img/locations/granite-bay-landmark.webp" rel="preload"/>
 <link href="/assets/main.css" rel="stylesheet"/>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}[data-card-prev]{padding-block-end:0!important}#body-dispatch[data-card-fit]{box-sizing:border-box;max-inline-size:100%;margin-block:clamp(1.08rem,1.45vw,1.28rem)!important}[data-card-prev]{padding-block-end:.65rem!important;margin-block-end:0!important}[data-card-prev]>:last-child,[data-card-prev]>:last-child>:last-child{margin-block-end:0!important}[data-card-next]{padding-block-start:.65rem!important;margin-block-start:0!important}[data-card-next]>:first-child{margin-block-start:0!important}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -38,14 +48,14 @@
 <div class="header-actions">
 <a class="header-phone" href="tel:+17147508637">(714) 750-8637</a>
 <a class="btn" href="tel:+17147508637">Request Service</a>
-<button aria-controls="mobDrawer" aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="drawerOpen">☰</button>
+<button aria-controls="mobDrawer" aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="drawerOpen" data-menu-fit>☰</button>
 </div>
 </div>
 </header>
 <div aria-label="Menu" aria-modal="true" class="mob-drawer" id="mobDrawer" role="dialog">
 <div class="overlay" id="drawerOverlay"></div>
 <nav aria-label="Mobile" class="panel">
-<button aria-label="Close menu" class="drawer-close" id="drawerClose">✕</button>
+<button aria-label="Close menu" class="drawer-close" id="drawerClose" data-close-fit>✕</button>
 <a href="/plumbing-services/">Services</a>
 <a href="/service-area/">Service Area</a>
 <a href="/blog/">Blog</a>
@@ -66,7 +76,7 @@
 <p class="lede">Granite Bay sits across Folsom Lake in Placer County, and lakefront living comes with its own plumbing considerations we handle regularly.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+17147508637">Call (714) 750-8637</a>
-<a class="btn-outline" href="https://wa.me/17147508637">Message us</a>
+
 </div>
 <div class="badge-row">
 <div class="badge badge-alt"><svg class="icon" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg>24/7 Emergency Line Open</div>
@@ -87,8 +97,12 @@
 <p>We dispatch to Granite Bay for the full range of residential plumbing work, water heater service, leak detection, drain and sewer work, and repiping, plus the well and septic-adjacent calls that come up more often here than in a fully municipal-water city. It is all handled by the same crew you'd get calling us from Folsom itself.</p>
 <p>Custom and semi-custom homes are more common in Granite Bay than in a standard subdivision-built city, which means plumbing layouts vary more from house to house, longer runs, more elaborate fixture counts, sometimes multiple water heaters serving different zones of a larger home. We don't treat a Granite Bay estate the same way we'd approach a standard three-bedroom layout, and we size any repair or replacement work to the home's actual plumbing footprint rather than a generic assumption based on square footage alone.</p>
 <p>Given the community's terrain, sloped lots, exposed granite outcroppings that give the area its name, drainage and grading around a home's foundation matter more here than on a flat inland lot. Poor drainage away from a foundation can stress underground lines over time. If you've noticed a damp spot near your foundation after rain, that's worth a look before it becomes a genuine slab or crawlspace leak down the line.</p>
-<p>Granite Bay's coverage spans two real ZIP codes, the primary 95746 and the western edge of the community that falls within 95661, shared with neighboring Roseville. Well and septic service, leak detection, and full emergency dispatch reach both ZIPs on the same 24/7 basis, whether your address sits closer to Folsom Lake or nearer the Roseville line.</p>
+<p data-card-prev>Granite Bay's coverage spans two real ZIP codes, the primary 95746 and the western edge of the community that falls within 95661, shared with neighboring Roseville. Well and septic service, leak detection, and full emergency dispatch reach both ZIPs on the same 24/7 basis, whether your address sits closer to Folsom Lake or nearer the Roseville line.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-card-fit><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
 <div class="checklist emergency-card">
+
+
 <h2>If You Have A Burst Pipe Or Active Leak</h2>
 <ul>
 <li>Shut off the main valve or well pump switch if you can reach it safely</li>
@@ -183,7 +197,7 @@
 <div class="footer-bottom"><span>© 2026 Folsom Express Plumbing. All rights reserved.</span><span><a href="/privacy-policy/">Privacy</a> · <a href="/terms-of-service/">Terms</a></span></div>
 <p class="policy-disclosure" style="font-size:12px;opacity:.75;margin-top:14px;grid-column:1/-1">Disclosure: Folsom Express Plumbing may receive compensation for calls and referrals connected through this website.</p></div>
 </footer>
-<div class="mobile-bar"><div class="wrap"><a class="call" href="tel:+17147508637">Call Now</a><a class="whatsapp" href="https://wa.me/17147508637">WhatsApp</a></div></div>
+<div class="mobile-bar"><div class="wrap"><a class="call" href="tel:+17147508637">Call Now</a></div></div>
 <script type="application/ld+json">
 [
 {

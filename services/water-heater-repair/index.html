@@ -16,12 +16,31 @@
 <link href="/assets/img/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png"/>
 <link href="/assets/img/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
 <link href="/favicon.ico" rel="icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link as="image" fetchpriority="high" href="/assets/img/services/water-heater-repair-hero.webp" rel="preload"/>
 <link href="/assets/main.css" rel="stylesheet"/>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -38,14 +57,14 @@
 <div class="header-actions">
 <a class="header-phone" href="tel:+17147508637">(714) 750-8637</a>
 <a class="btn" href="tel:+17147508637">Request Service</a>
-<button aria-controls="mobDrawer" aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="drawerOpen">☰</button>
+<button aria-controls="mobDrawer" aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="drawerOpen" data-menu-fit>☰</button>
 </div>
 </div>
 </header>
 <div aria-label="Menu" aria-modal="true" class="mob-drawer" id="mobDrawer" role="dialog">
 <div class="overlay" id="drawerOverlay"></div>
 <nav aria-label="Mobile" class="panel">
-<button aria-label="Close menu" class="drawer-close" id="drawerClose">✕</button>
+<button aria-label="Close menu" class="drawer-close" id="drawerClose" data-close-fit>✕</button>
 <a href="/plumbing-services/">Services</a>
 <a href="/service-area/">Service Area</a>
 <a href="/blog/">Blog</a>
@@ -63,10 +82,11 @@
 <div>
 <span class="eyebrow">24/7 emergency service in Folsom, CA</span>
 <h1>Emergency Water Heater Repair in Folsom, CA</h1>
+<p class="service-hero-intake">When you call, tell us what changed: no hot water, a leak, an error code or uneven temperature.</p>
 <p class="lede">Not every water heater problem means a new unit. We repair what's genuinely fixable and tell you honestly when replacement is the better value instead.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+17147508637">Call (714) 750-8637</a>
-<a class="btn-outline" href="https://wa.me/17147508637">Message us</a>
+
 </div>
 <div class="badge-row">
 
@@ -84,12 +104,24 @@
 <p>We also see water heater problems that turn out not to be about the water heater at all. Inconsistent hot water across different fixtures in the house sometimes traces back to a failing mixing valve or a plumbing layout issue rather than the tank. A rotten-egg smell from hot water taps specifically, not cold, is a bacterial reaction with the anode rod, fixable with a rod replacement and a tank flush rather than a full unit swap.</p>
 <p>If your unit is still under manufacturer coverage, we'll check that before recommending a paid repair, since some parts and even labor can be covered depending on the unit's age and the original installer's paperwork. And if a leaking or failed unit has already caused water damage to the surrounding floor or drywall, that cleanup is separate from the repair itself. Our <a href="/services/water-heater-installation-replacement/">water heater installation and replacement</a> page covers what a full swap looks like if repair isn't the right call for your unit.</p>
 <p>Same-day repair is realistic for most of the issues listed above, a thermocouple, heating element, or valve replacement doesn't typically require a special-order part, so we carry the common failure parts on the truck rather than scheduling a separate visit once parts arrive. Every repair is performed to California Plumbing Code (UPC-based) standards. If your unit uses an uncommon or discontinued part, we'll tell you honestly at diagnosis time rather than after a wasted trip. We'll also give you a realistic timeline for sourcing it rather than an open-ended guess about when it might actually show up on our end.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Has the hot water stopped?</strong><p class="body-dispatch-text">Tell us if the heater leaks, gives an error or only runs cold at certain taps.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
 <h2>When a Water Heater Leak Cannot Wait</h2>
 <p>A water heater leak is one of the most common emergency calls we get. A small drip can turn into a full tank of water on a garage or closet floor, and a leak at the top of a unit can run into the ceiling below. If you see water, treat it as urgent.</p><p>We can often repair a leaking fitting, valve, or connection on the spot. If the tank itself has failed, we will explain the replacement options right away so you are not left without hot water longer than necessary. For a full swap, see our <a href="/services/water-heater-installation-replacement/">water heater installation and replacement</a> page.</p>
 <div class="checklist emergency-card">
 <h3>Before the technician arrives</h3>
 <ul><li>Turn off the cold water supply valve on top of the heater, and if you can reach it safely, shut the main valve too.</li><li>For an electric unit, switch off its breaker. For a gas unit, turn the gas control to off or pilot.</li><li>Do not touch the heater or the wet floor if water is near outlets or the electric panel.</li><li>Clear stored items away from the base so we can reach the unit quickly.</li></ul>
 </div>
+
+<section class="leadsmart-intake" id="leadsmart-intake-h0" aria-labelledby="leadsmart-intake-h0-title">
+<h2 id="leadsmart-intake-h0-title">Tank water heater symptoms and serviceable parts</h2>
+<p>For gas, electric or hybrid water heater repair, note whether hot water runs out, smells like sulfur, or leaks from the top or bottom of the tank. Say if a pilot light will not stay lit or the tank makes popping or banging noises. For maintenance, ask about flushing to remove sediment. A repair may involve a thermostat, electric element, anode rod, drain or relief valve, gas valve or expansion tank; the plumber needs to check the heater and its setup first.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
+<h2 id="leadsmart-intake-brand-title">What is on the tank label?</h2>
+<p>A. O. Smith, Rheem and Bradford White are examples of tank water heater brands. Mention the brand already installed and whether the tank uses gas or electricity. You do not have to choose a replacement brand before calling.</p>
+</section>
 <div class="about-block">
 <h2>Water heater repair across Folsom</h2>
 <p>The homes of Natoma Station, Prairie Oaks, and Broadstone were built in the 1990s, so many are now on a second or third water heater, and others still run an original unit. In Empire Ranch and Willow Creek Estates, units are often newer but run hard in large households. Older Historic District homes can have garage and closet installs that need updating to current code. We carry the common parts for all of them.</p>
@@ -188,7 +220,7 @@
 <div class="footer-bottom"><span>© 2026 Folsom Express Plumbing. All rights reserved.</span><span><a href="/privacy-policy/">Privacy</a> · <a href="/terms-of-service/">Terms</a></span></div>
 <p class="policy-disclosure" style="font-size:12px;opacity:.75;margin-top:14px;grid-column:1/-1">Disclosure: Folsom Express Plumbing may receive compensation for calls and referrals connected through this website.</p></div>
 </footer>
-<div class="mobile-bar"><div class="wrap"><a class="call" href="tel:+17147508637">Call Now</a><a class="whatsapp" href="https://wa.me/17147508637">WhatsApp</a></div></div>
+<div class="mobile-bar"><div class="wrap"><a class="call" href="tel:+17147508637">Call Now</a></div></div>
 <script type="application/ld+json">[
  {
  "@context": "https://schema.org",

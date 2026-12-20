@@ -16,11 +16,21 @@
 <link href="/assets/img/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png"/>
 <link href="/assets/img/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
 <link href="/favicon.ico" rel="icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="/assets/main.css" rel="stylesheet"/>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-viewport-polish">@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -37,14 +47,14 @@
 <div class="header-actions">
 <a class="header-phone" href="tel:+17147508637">(714) 750-8637</a>
 <a class="btn" href="tel:+17147508637">Request Service</a>
-<button aria-controls="mobDrawer" aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="drawerOpen">☰</button>
+<button aria-controls="mobDrawer" aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="drawerOpen" data-menu-fit>☰</button>
 </div>
 </div>
 </header>
 <div aria-label="Menu" aria-modal="true" class="mob-drawer" id="mobDrawer" role="dialog">
 <div class="overlay" id="drawerOverlay"></div>
 <nav aria-label="Mobile" class="panel">
-<button aria-label="Close menu" class="drawer-close" id="drawerClose">✕</button>
+<button aria-label="Close menu" class="drawer-close" id="drawerClose" data-close-fit>✕</button>
 <a href="/plumbing-services/">Services</a>
 <a href="/service-area/">Service Area</a>
 <a href="/blog/">Blog</a>
@@ -64,7 +74,7 @@
 <p class="lede">Older streets, mature trees and a busy Sutter Street business district. Here is how we approach plumbing in Folsom's historic core.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+17147508637">Call (714) 750-8637</a>
-<a class="btn-outline" href="https://wa.me/17147508637">Message us</a>
+
 </div>
 </div>
 </div>
@@ -73,6 +83,8 @@
 <div class="wrap twocol">
 <article class="prose">
 <p>Historic Folsom is the town's original center. Historic Folsom's own history page traces the district to the 1850s and notes that Sutter Street later became part of the Lincoln Highway. Today Sutter Street holds antique shops, boutiques, restaurants and more than 100 businesses, and homes fill the older streets around it.</p><p>Listing sites describe the residential blocks southeast of the district as ranch-style and tri-level homes with some small bungalows, and they list a median build year near 1955. Those numbers come from an aggregator, not a city record, so treat them as a rough picture only. Your own house may be older or newer, and the only way to know what is inside the walls is to test and look.</p><p>That is how we work here. We check water pressure, fixtures and drain flow first, and when a drain keeps backing up we use a camera before recommending a repair. We do not assume an older house has any particular pipe material or problem, and we explain what we find before you decide anything.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+17147508637">Call (714) 750-8637</a></section>
 <h2>Sewer lines, tree roots and the cleanout</h2>
 <p>Older Folsom streets are known for mature shade trees, and listing descriptions of the area mention large tree-shaded backyards. The City of Folsom notes that roots can cause problems at water meters, and it advises against planting trees over the sewer line. If drains in more than one part of the house slow down together, the main line is the place to look.</p>
 <figure data-section-photo style="margin:20px 0 26px;max-width:min(100%,calc(100vw - 48px))"><img src="/images/section-photos/interior-of-a-sewer-pipe-viewed-on-inspection-equipment-8a7f599eac3c.webp" alt="Interior of a sewer pipe viewed on inspection equipment" width="1040" height="585" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px"/></figure>
@@ -151,7 +163,7 @@
 <div class="footer-bottom"><span>© 2026 Folsom Express Plumbing. All rights reserved.</span><span><a href="/privacy-policy/">Privacy</a> · <a href="/terms-of-service/">Terms</a></span></div>
 <p class="policy-disclosure" style="font-size:12px;opacity:.75;margin-top:14px;grid-column:1/-1">Disclosure: Folsom Express Plumbing may receive compensation for calls and referrals connected through this website.</p></div>
 </footer>
-<div class="mobile-bar"><div class="wrap"><a class="call" href="tel:+17147508637">Call Now</a><a class="whatsapp" href="https://wa.me/17147508637">WhatsApp</a></div></div>
+<div class="mobile-bar"><div class="wrap"><a class="call" href="tel:+17147508637">Call Now</a></div></div>
 <script type="application/ld+json">
 [
 {
