@@ -30,6 +30,14 @@
 .body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+
+.resgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:8px 0 26px}
+.res{background:#fff;border:1px solid var(--line,#e5e7eb);border-radius:14px;padding:16px 18px}
+.res h4{font-size:17px;margin:0 0 4px}
+.res p{font-size:14.5px;line-height:1.55;margin:0;opacity:.9}
+@media(max-width:768px){.resgrid{grid-template-columns:1fr}}
+
+.policy-disclosure{font-size:12.5px;line-height:1.6;opacity:.85;padding:14px 0}
 </style>
 <style id="service-viewport-polish">@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}[data-card-prev]{padding-block-end:0!important}#body-dispatch[data-card-fit]{box-sizing:border-box;max-inline-size:100%;margin-block:clamp(1.08rem,1.45vw,1.28rem)!important}[data-card-prev]{padding-block-end:.65rem!important;margin-block-end:0!important}[data-card-prev]>:last-child,[data-card-prev]>:last-child>:last-child{margin-block-end:0!important}[data-card-next]{padding-block-start:.65rem!important;margin-block-start:0!important}[data-card-next]>:first-child{margin-block-start:0!important}</style>
 </head>
@@ -94,7 +102,7 @@
 <p>Granite Bay borders Folsom Lake directly, with Granite Bay Beach and Beals Point both inside the community, and a meaningful share of homes here are built specifically to take advantage of lake or hillside views. Unlike Folsom itself, Granite Bay sits in Placer County rather than Sacramento County. The plumbing challenges its houses face track closely with what we see across the lake though: large custom homes on varied terrain, often with more complex plumbing runs than a standard subdivision layout.</p>
 <p>Well and septic systems show up more often in Granite Bay's more rural, larger-lot properties than they do inside Folsom's city limits. That changes the service mix, well pressure tank issues and septic maintenance become real, recurring calls here in a way they rarely are on a standard municipal-water city lot.</p>
 <p>Homes closer to the lakefront and Beals Point also deal with pool and irrigation systems tied into the main line more often than average, given the recreational, water-oriented lifestyle much of the community is built around. A leak in one of those systems can drive up a water bill for months before it's traced back to the actual source.</p>
-<p>We dispatch to Granite Bay for the full range of residential plumbing work, water heater service, leak detection, drain and sewer work, and repiping, plus the well and septic-adjacent calls that come up more often here than in a fully municipal-water city. It is all handled by the same crew you'd get calling us from Folsom itself.</p>
+<p>We dispatch to Granite Bay for the full range of residential plumbing work, water heater service, leak detection, drain and sewer work, and repiping, plus the well and septic-adjacent calls that come up more often here than in a fully municipal-water city. It is all covered by the same 24/7 line as Folsom itself.</p>
 <p>Custom and semi-custom homes are more common in Granite Bay than in a standard subdivision-built city, which means plumbing layouts vary more from house to house, longer runs, more elaborate fixture counts, sometimes multiple water heaters serving different zones of a larger home. We don't treat a Granite Bay estate the same way we'd approach a standard three-bedroom layout, and we size any repair or replacement work to the home's actual plumbing footprint rather than a generic assumption based on square footage alone.</p>
 <p>Given the community's terrain, sloped lots, exposed granite outcroppings that give the area its name, drainage and grading around a home's foundation matter more here than on a flat inland lot. Poor drainage away from a foundation can stress underground lines over time. If you've noticed a damp spot near your foundation after rain, that's worth a look before it becomes a genuine slab or crawlspace leak down the line.</p>
 <p data-card-prev>Granite Bay's coverage spans two real ZIP codes, the primary 95746 and the western edge of the community that falls within 95661, shared with neighboring Roseville. Well and septic service, leak detection, and full emergency dispatch reach both ZIPs on the same 24/7 basis, whether your address sits closer to Folsom Lake or nearer the Roseville line.</p>
@@ -123,20 +131,21 @@
 <div class="steps">
 <div class="step"><div class="n">01</div><h3>You call</h3><p>Any hour, 24/7 dispatch for Granite Bay.</p></div>
 <div class="step"><div class="n">02</div><h3>We confirm ZIP</h3><p>Your street, your neighborhood, confirmed.</p></div>
-<div class="step"><div class="n">03</div><h3>We arrive</h3><p>A real crew that knows Granite Bay.</p></div>
+<div class="step"><div class="n">03</div><h3>We arrive</h3><p>A plumber who works in Granite Bay.</p></div>
 <div class="step"><div class="n">04</div><h3>It's fixed</h3><p>Explained clearly, done right.</p></div>
 </div>
 </div>
 </div>
 <h2>What we handle near you in Granite Bay</h2>
 <div class="service-grid two-col">
-<a class="service-card" href="/"><h3>Emergency Plumber</h3><p>24/7 response, real crew, no franchise call center.</p><span>View service →</span></a>
+<a class="service-card" href="/"><h3>Emergency Plumber</h3><p>24/7 line for burst pipes, leaks and backups.</p><span>View service →</span></a>
 <a class="service-card" href="/services/water-heater-installation-replacement/"><h3>Water Heater Installation</h3><p>Tank and tankless systems, sized right.</p><span>View service →</span></a>
 <a class="service-card" href="/services/leak-detection-slab-leak-repair/"><h3>Leak Detection</h3><p>Slab and hidden leaks, pinpointed electronically.</p><span>View service →</span></a>
 <a class="service-card" href="/services/drain-cleaning-unclogging/"><h3>Drain Cleaning</h3><p>Snaking or hydro jetting, diagnosed first.</p><span>View service →</span></a>
 <a class="service-card" href="/services/sewer-line-repair/"><h3>Sewer Line Repair</h3><p>Camera inspection before any repair decision.</p><span>View service →</span></a>
 <a class="service-card" href="/services/repiping-whole-home-pipe-replacement/"><h3>Repiping</h3><p>Aging galvanized and copper line replacement.</p><span>View service →</span></a>
 </div>
+<h2>Who To Call In Granite Bay</h2><p>Permit and utility contacts were checked in December 2026.</p><div class="resgrid"><div class="res"><h4>Placer County Building Services</h4><p>Granite Bay is unincorporated, so permits go through Placer County.</p></div><div class="res"><h4>Your Water Provider</h4><p>Your water bill names the district that serves your Granite Bay address, and that is who to call about a break at the meter.</p></div><div class="res"><h4>Power: PG&amp;E or SMUD</h4><p>Report an outage to whichever utility is on your electric bill. For a downed line, stay well back and call 911.</p></div><div class="res"><h4>PG&amp;E Gas Emergency</h4><p>If you smell gas, leave the house, call 911, then PG&amp;E at 1-800-743-5000.</p></div><div class="res"><h4>Call 811 Before Digging</h4><p>USA North 811 marks buried lines for free before you dig for a sewer or water line.</p></div></div>
 <h2>Common questions</h2>
 <div class="faq-list">
 <details><summary>Do you cover every ZIP code in Granite Bay?</summary><p>Yes. Granite Bay spans the primary 95746 ZIP plus a western edge in 95661 shared with Roseville, and we dispatch throughout both, from Folsom Lake to the Roseville line.</p></details>

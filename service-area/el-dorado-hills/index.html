@@ -30,6 +30,14 @@
 .body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+
+.resgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:8px 0 26px}
+.res{background:#fff;border:1px solid var(--line,#e5e7eb);border-radius:14px;padding:16px 18px}
+.res h4{font-size:17px;margin:0 0 4px}
+.res p{font-size:14.5px;line-height:1.55;margin:0;opacity:.9}
+@media(max-width:768px){.resgrid{grid-template-columns:1fr}}
+
+.policy-disclosure{font-size:12.5px;line-height:1.6;opacity:.85;padding:14px 0}
 </style>
 <style id="service-viewport-polish">@media(max-width:900px){button[data-menu-fit],button[data-close-fit]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-menu-fit]:has(.menu-fit-lines){display:inline-grid;place-items:center;color:#1b2b3b;background:#fff;border:1px solid #64748b}button[data-menu-fit] .menu-fit-lines{display:block!important;inline-size:22px;block-size:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-menu-fit]:has(.menu-fit-lines)::before,button[data-menu-fit]:has(.menu-fit-lines)::after{content:none!important}}[data-card-prev]{padding-block-end:0!important}#body-dispatch[data-card-fit]{box-sizing:border-box;max-inline-size:100%;margin-block:clamp(1.08rem,1.45vw,1.28rem)!important}[data-card-prev]{padding-block-end:.65rem!important;margin-block-end:0!important}[data-card-prev]>:last-child,[data-card-prev]>:last-child>:last-child{margin-block-end:0!important}[data-card-next]{padding-block-start:.65rem!important;margin-block-start:0!important}[data-card-next]>:first-child{margin-block-start:0!important}</style>
 </head>
@@ -73,7 +81,7 @@
 <div>
 <span class="eyebrow">El Dorado Hills, CA</span>
 <h1>Emergency Plumber El Dorado Hills CA Near Folsom</h1>
-<p class="lede">El Dorado Hills sits just up Highway 50 from Folsom, and we cover it the same way we cover our home city: real crew, real availability, day or night.</p>
+<p class="lede">El Dorado Hills sits just up Highway 50 from Folsom, and it is covered the same way as Folsom, day or night.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+17147508637">Call (714) 750-8637</a>
 
@@ -94,7 +102,7 @@
 <p>El Dorado Hills has grown fast, and its housing stock reflects that. Large master-planned communities like Serrano, built around its own country club and golf course, and The Promontory, a gated community along Folsom Lake's shoreline, sit alongside older sections closer to the El Dorado Hills Town Center on Highway 50. That range matters for plumbing the same way it does in Folsom itself, newer slab-foundation construction has different failure patterns than anything built even a decade or two earlier.</p>
 <p>Newer homes in the Serrano and Promontory area typically have copper or PEX supply lines, and the area's rolling, oak-studded terrain means many lots sit on graded hillsides. We look at how a lot drains and where lines run before we guess at the cause of a leak, so the diagnosis starts from the house in front of us.</p>
 <p>Because El Dorado Hills sits at a higher elevation than Folsom itself, water pressure and delivery can behave a little differently depending on which pressure zone a specific street sits in, something worth mentioning if you've noticed pressure that seems inconsistent with what neighbors describe. We check static pressure as a matter of course on any call here rather than assuming Folsom-typical numbers apply directly across the county line.</p>
-<p>We dispatch to El Dorado Hills for the same range of work we handle in Folsom: water heater installation and repair, drain cleaning, leak detection, repiping, and full emergency response for burst pipes and active leaks. Being just up the highway means a real arrival window rather than a vague same-day promise routed through a call center that doesn't know the difference between Serrano and the Town Center.</p>
+<p>We dispatch to El Dorado Hills for the same range of work we handle in Folsom: water heater installation and repair, drain cleaning, leak detection, repiping, and full emergency response for burst pipes and active leaks. When you call, the dispatcher gives you a realistic arrival window for your part of El Dorado Hills, whether that is Serrano or near the Town Center.</p>
 <p>El Dorado Hills also sees a fair number of homes with pools, spas, and irrigation systems tied into the main water line, similar to what we see in Folsom's own lake-adjacent neighborhoods. A leak in any of those systems can run for weeks without an obvious sign beyond a creeping water bill, and by the time it's noticed visually, it's often already affecting landscaping or, in the worst cases, foundation moisture. If your bill has climbed without a clear explanation, that's worth a real leak-detection visit rather than assuming it will resolve on its own.</p>
 <p>The El Dorado Hills Town Center area, closer to Highway 50, tends to have a different mix of commercial and multi-family plumbing needs than the residential-heavy neighborhoods further into the hills. We handle both, and if you're a property manager or business owner in the Town Center corridor, the same commercial plumbing standards we apply in Folsom, backflow testing, grease trap service, minimal-downtime scheduling, apply here as well.</p>
 <p data-card-prev>El Dorado Hills is served almost entirely by the 95762 ZIP, though a few addresses on the far eastern edge fall in 95682, shared with Cameron Park. Every address, from Serrano down to the streets nearest the Folsom line at 95630, gets the same 24/7 emergency dispatch and the same water heater and leak detection response we run in Folsom itself.</p>
@@ -123,20 +131,21 @@
 <div class="steps">
 <div class="step"><div class="n">01</div><h3>You call</h3><p>Any hour, 24/7 dispatch for El Dorado Hills.</p></div>
 <div class="step"><div class="n">02</div><h3>We confirm ZIP</h3><p>Your street, your neighborhood, confirmed.</p></div>
-<div class="step"><div class="n">03</div><h3>We arrive</h3><p>A real crew that knows El Dorado Hills.</p></div>
+<div class="step"><div class="n">03</div><h3>We arrive</h3><p>A plumber who works in El Dorado Hills.</p></div>
 <div class="step"><div class="n">04</div><h3>It's fixed</h3><p>Explained clearly, done right.</p></div>
 </div>
 </div>
 </div>
 <h2>What we handle near you in El Dorado Hills</h2>
 <div class="service-grid two-col">
-<a class="service-card" href="/"><h3>Emergency Plumber</h3><p>24/7 response, real crew, no franchise call center.</p><span>View service →</span></a>
+<a class="service-card" href="/"><h3>Emergency Plumber</h3><p>24/7 line for burst pipes, leaks and backups.</p><span>View service →</span></a>
 <a class="service-card" href="/services/water-heater-installation-replacement/"><h3>Water Heater Installation</h3><p>Tank and tankless systems, sized right.</p><span>View service →</span></a>
 <a class="service-card" href="/services/leak-detection-slab-leak-repair/"><h3>Leak Detection</h3><p>Slab and hidden leaks, pinpointed electronically.</p><span>View service →</span></a>
 <a class="service-card" href="/services/drain-cleaning-unclogging/"><h3>Drain Cleaning</h3><p>Snaking or hydro jetting, diagnosed first.</p><span>View service →</span></a>
 <a class="service-card" href="/services/sewer-line-repair/"><h3>Sewer Line Repair</h3><p>Camera inspection before any repair decision.</p><span>View service →</span></a>
 <a class="service-card" href="/services/repiping-whole-home-pipe-replacement/"><h3>Repiping</h3><p>Aging galvanized and copper line replacement.</p><span>View service →</span></a>
 </div>
+<h2>Who To Call In El Dorado Hills</h2><p>Permit and utility contacts were checked in December 2026.</p><div class="resgrid"><div class="res"><h4>El Dorado County Building Services</h4><p>El Dorado Hills is unincorporated, so permits go through El Dorado County rather than a city.</p></div><div class="res"><h4>Your Water Provider</h4><p>Your water bill names the district that serves your El Dorado Hills address, and that is who to call about a break at the meter.</p></div><div class="res"><h4>Power: PG&amp;E or SMUD</h4><p>Report an outage to whichever utility is on your electric bill. For a downed line, stay well back and call 911.</p></div><div class="res"><h4>PG&amp;E Gas Emergency</h4><p>If you smell gas, leave the house, call 911, then PG&amp;E at 1-800-743-5000.</p></div><div class="res"><h4>Call 811 Before Digging</h4><p>USA North 811 marks buried lines for free before you dig for a sewer or water line.</p></div></div>
 <h2>Common questions</h2>
 <div class="faq-list">
 <details><summary>Do you cover every ZIP code in El Dorado Hills?</summary><p>Yes. El Dorado Hills is served mainly by the 95762 ZIP code, with a few far-eastern addresses in 95682 shared with Cameron Park, and we dispatch throughout, including Serrano, The Promontory, and the areas around the Town Center on Highway 50.</p></details>
